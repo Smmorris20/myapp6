@@ -2,7 +2,7 @@
   agent any
 
   environment {
-    DOCKERHUB = credentials('DockerHub')         // Exposes DOCKERHUB_USR / DOCKERHUB_PSW
+    DOCKERHUB = credentials('DHub')         // Exposes DOCKERHUB_USR / DOCKERHUB_PSW
   }
 
   stages {
